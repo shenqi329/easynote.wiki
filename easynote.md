@@ -12,7 +12,7 @@
     }
 }
 ```
-### 表格code编码
+表格code编码
 | value      |    desc  | info  |
 | :--------  | --------:| :--:  |
 | 000001     | success  |  null |
