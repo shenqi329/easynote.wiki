@@ -4,17 +4,13 @@
 ##统一接口说明
 通用接口采用Json格式，返回内容已code代表成功失败，desc代表信息，data代表具体的数据，后续不再描述
 [响应通用格式] 
-``` python
-@requires_authorization
-def somefunc(param1='', param2=0):
-    '''A docstring'''
-    if param1 > param2: # interesting
-        print 'Greater'
-    return (param2 - param1 + 1) or None
-class SomeClass:
-    pass
->>> message = '''interpreter
-... prompt'''
+``` json
+{
+    "code":"000001",
+    "resp":"success",
+    "data":{
+    }
+}
 ```
 
 ##登录模块
